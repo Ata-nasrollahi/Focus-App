@@ -186,7 +186,11 @@ svg {
     padding: 5px;
     gap: 5px;
 }
-
+.flow-items{
+    width: fit-content;
+    height: fit-content;
+    gap: 5px;
+}
 .flow-item {
     width: 35px;
     height: 35px;
@@ -198,6 +202,16 @@ svg {
     background-color: rgb(217, 217, 217);
     transition: background-color 0.5s linear;
 }
+
+.focus-text{
+    font-size: 20px;
+    font-weight:300;
+    font-family: Rubik;
+    padding-left: 2px;
+}
+
+
+
 
 /* classes */
 .flex {

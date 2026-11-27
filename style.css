@@ -167,7 +167,7 @@ body {
     box-shadow: 0 0 7px 0 #0000002a;
 }
 
-.foot-buttons:hover {
+svg:hover {
     scale: 105%;
     transition: scale 0.4s ease-out;
 }
@@ -178,8 +178,7 @@ svg {
 
 .flow-box {
     position: absolute;
-    top: -40px;
-    left: 275px;
+    top: -45px;
     width: fit-content;
     height: fit-content;
     box-shadow: 0 0 7px 0 #0000002a;

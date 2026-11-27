@@ -176,38 +176,28 @@ svg {
     width: 30px;
 }
 
-.flow-box{
+.flow-box {
     position: absolute;
     top: -40px;
+    left: 275px;
     width: fit-content;
-    height: 40px;
+    height: fit-content;
     box-shadow: 0 0 7px 0 #0000002a;
     border-radius: 10px;
-    padding:0 10px;
-    gap: calc();
+    padding: 5px;
     gap: 5px;
 }
-.flow-item{
+
+.flow-item {
     width: 35px;
     height: 35px;
     background-color: white;
     border-radius: 10px;
 }
-.flow-item:hover{
+
+.flow-item:hover {
     background-color: rgb(217, 217, 217);
     transition: background-color 0.5s linear;
-}
-
-.small{
-    width: 20px;
-}
-
-.medium{
-    width: 25px;
-}
-
-.big{
-    width: 30px;
 }
 
 /* classes */
@@ -227,4 +217,24 @@ svg {
 
 .hidden {
     display: none;
+}
+
+.visi-hidden{
+    visibility: hidden;
+}
+
+.active {
+    background-color: rgb(217, 217, 217);
+}
+
+.small {
+    scale: 80%;
+}
+
+.medium {
+    scale: 100%;
+}
+
+.big {
+    scale: 125%;
 }

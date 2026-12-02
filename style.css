@@ -14,7 +14,7 @@ body {
     display: flex;
     align-items: center;
     flex-direction: column;
-    background-color: white;
+    /* background-color: white; */
     padding: 10px;
 }
 
@@ -153,10 +153,15 @@ body {
 .focus {
     font-size: larger;
     font-weight: 400;
+    transition: all 0.5s linear;
 }
 
 /* focus-style up*/
 /* foot */
+
+.timer {
+    all: unset;
+}
 
 .foot-buttons {
     font-size: 25px;
@@ -176,21 +181,32 @@ svg {
     width: 30px;
 }
 
+.timer {
+    width: 41px;
+    height: 30px;
+    font-size: 25px;
+}
+
+
+
 .flow-box {
     position: absolute;
-    top: -45px;
+    top: -50px;
+    flex-direction: column;
     width: fit-content;
     height: fit-content;
     box-shadow: 0 0 7px 0 #0000002a;
     border-radius: 10px;
-    padding: 5px;
+    padding: 10px !important;
     gap: 5px;
 }
-.flow-items{
+
+.flow-items {
     width: fit-content;
     height: fit-content;
-    gap: 5px;
+    gap: 8px;
 }
+
 .flow-item {
     width: 35px;
     height: 35px;
@@ -203,10 +219,9 @@ svg {
     transition: background-color 0.5s linear;
 }
 
-.focus-text{
+.focus-text {
     font-size: 20px;
-    font-weight:300;
-    font-family: Rubik;
+    font-weight: 300;
     padding-left: 2px;
 }
 
@@ -232,7 +247,7 @@ svg {
     display: none;
 }
 
-.visi-hidden{
+.visi-hidden {
     visibility: hidden;
 }
 

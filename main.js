@@ -45,7 +45,6 @@ pausePlay.addEventListener('click', () => {
 flowItems.forEach(flowItem => {
   flowItem.addEventListener('click', () => {
     flowItem.classList.toggle('active')
-    console.log(flowItem.classList)
     focusBox.classList.toggle(`${flowItem.classList[2]}`)
     if (preFlowItem != null) {
       preFlowItem.classList.toggle('active')

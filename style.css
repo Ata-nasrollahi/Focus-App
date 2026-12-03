@@ -22,7 +22,7 @@ body {
     width: 100%;
     height: 10%;
     border-radius: 50px;
-    overflow: hidden;
+
     padding: 0 20px;
     box-shadow: 0 0 7px 0 #0000002a;
 }
@@ -71,7 +71,39 @@ body {
 .right {
     width: 50%;
     height: 100%;
+    justify-content: end !important;
 }
+.github-link{
+    position: relative;
+}
+
+.github-link::after{
+    opacity: 0;
+    content: 'click me';
+    display: block;
+    position: absolute;
+    bottom: -20px;
+    left:50%;
+    transform: translateX(-50%);
+    width: 54px;
+    padding: 4px 5px;
+    color: rgb(79, 79, 79);
+    font-size: 14px;
+    border-radius: 15px;
+    background-color: white;
+    box-shadow: 0 0 7px 0 #0000002a;
+    transition: opacity 0.5s ease-in-out;
+
+}
+.github-link:hover::after{
+    opacity: 1;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.github{
+    width: 65px;
+}
+
 
 /* main */
 
@@ -179,6 +211,7 @@ svg:hover {
 
 svg {
     width: 30px;
+    transition: scale 0.4s ease-out;
 }
 
 .timer {
@@ -199,6 +232,7 @@ svg {
     border-radius: 10px;
     padding: 10px !important;
     gap: 5px;
+    transition: all 0.3s ease-in-out;
 }
 
 .flow-items {
@@ -248,7 +282,8 @@ svg {
 }
 
 .visi-hidden {
-    visibility: hidden;
+    opacity: 0;
+    transition: all 0.3s ease-in-out;
 }
 
 .active {
@@ -257,12 +292,15 @@ svg {
 
 .small {
     scale: 80%;
+    transition: all 0.5s ease-in-out;
 }
 
 .medium {
     scale: 100%;
+    transition: all 0.5s ease-in-out;
 }
 
 .big {
     scale: 125%;
+    transition: all 0.5s ease-in-out;
 }

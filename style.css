@@ -73,11 +73,11 @@ body {
     height: 100%;
     justify-content: end !important;
 }
-.github-link{
+.link-icon{
     position: relative;
 }
 
-.github-link::after{
+.link-icon::after{
     opacity: 0;
     content: 'click me';
     display: block;
@@ -95,14 +95,11 @@ body {
     transition: opacity 0.5s ease-in-out;
 
 }
-.github-link:hover::after{
+.link-icon:hover::after{
     opacity: 1;
     transition: opacity 0.3s ease-in-out;
 }
 
-.github{
-    width: 65px;
-}
 
 
 /* main */
@@ -303,4 +300,8 @@ svg {
 .big {
     scale: 125%;
     transition: all 0.5s ease-in-out;
+}
+
+.icon-big{
+    width: 65px;
 }
